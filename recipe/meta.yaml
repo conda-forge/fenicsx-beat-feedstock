@@ -1,6 +1,6 @@
 {% set name = "fenicsx-beat" %}
 {% set python_min = "3.12" %}
-{% set version = "0.16.1" %}
+{% set version = "0.17.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/finsberg/fenicsx-beat/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: e157ae09efdf812aab6cb04a86e7a134fddb06409edaf1626f7284ca981c29a8
+  sha256: c3fe273d23a74aa21e54df447e8e55b7a03fe5446a875f2dc71226e51f6eaf8d
 
 
 build:
